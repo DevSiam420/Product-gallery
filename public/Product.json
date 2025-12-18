@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Wooden Chair",
+    "description": "A classic handmade wooden chair with a timeless vintage design.",
+    "currentBidPrice": 120,
+    "timeLeft": "3h 20m",
+    "bidsCount": 8,
+    "image": "https://picsum.photos/400/300?random=1"
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch Pro",
+    "description": "Modern smart watch with health tracking and notification features.",
+    "currentBidPrice": 220,
+    "timeLeft": "5h 10m",
+    "bidsCount": 15,
+    "image": "https://picsum.photos/400/300?random=2"
+  },
+  {
+    "id": 3,
+    "title": "Gaming Headphones",
+    "description": "High-quality surround sound gaming headphones with noise cancellation.",
+    "currentBidPrice": 95,
+    "timeLeft": "1h 45m",
+    "bidsCount": 12,
+    "image": "https://picsum.photos/400/300?random=3"
+  },
+  {
+    "id": 4,
+    "title": "Mountain Bicycle",
+    "description": "Durable mountain bike suitable for rough terrains and long rides.",
+    "currentBidPrice": 480,
+    "timeLeft": "8h 30m",
+    "bidsCount": 21,
+    "image": "https://picsum.photos/400/300?random=4"
+  },
+  {
+    "id": 5,
+    "title": "Antique Wall Clock",
+    "description": "Beautiful antique wall clock with classic Roman numeral design.",
+    "currentBidPrice": 160,
+    "timeLeft": "2h 55m",
+    "bidsCount": 10,
+    "image": "https://picsum.photos/400/300?random=5"
+  },
+  {
+    "id": 6,
+    "title": "DSLR Camera",
+    "description": "Professional DSLR camera ideal for photography and videography.",
+    "currentBidPrice": 750,
+    "timeLeft": "6h 40m",
+    "bidsCount": 18,
+    "image": "https://picsum.photos/400/300?random=6"
+  },
+  {
+    "id": 7,
+    "title": "Luxury Leather Bag",
+    "description": "Premium quality leather bag with elegant design and spacious interior.",
+    "currentBidPrice": 310,
+    "timeLeft": "4h 15m",
+    "bidsCount": 14,
+    "image": "https://picsum.photos/400/300?random=7"
+  }
+]
